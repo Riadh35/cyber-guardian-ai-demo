@@ -41,7 +41,7 @@ Le guide détaillé est dans [GUIDE-TESTEUR.md](GUIDE-TESTEUR.md).
 
 ## Vidéo de présentation
 
-La vidéo (16:9 et 9:16, voix off française, sous-titres) est jointe à la note de version.
+La vidéo (16:9 et 9:16, voix off française, sous-titres) est jointe à la note de version. Elle a été conçue pour LinkedIn : l'invitation finale « Commentez TESTEUR » concerne cette diffusion. Pour essayer la démo, téléchargez-la dans la section Releases.
 
 ## Code source et licence
 
