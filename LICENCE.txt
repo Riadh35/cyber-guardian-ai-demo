@@ -1,0 +1,58 @@
+CYBER GUARDIAN AI — CONTRAT DE LICENCE D'UTILISATEUR FINAL (logiciel propriétaire)
+Version 1.0 du 25 novembre 2026
+
+Copyright (c) 2026 Riadh Ben Khaled. Tous droits réservés.
+Contact : contact@guardianwall.fr
+
+En installant, copiant ou utilisant Cyber Guardian AI (le « Logiciel »), vous acceptez le présent contrat.
+Si vous ne l'acceptez pas, n'installez pas et n'utilisez pas le Logiciel.
+
+1. Propriété
+   Le Logiciel, son code, sa documentation et ses éléments graphiques restent la propriété exclusive de
+   Riadh Ben Khaled (l'« Éditeur »). Le Logiciel est concédé sous licence, il n'est pas vendu.
+
+2. Licence accordée
+   L'Éditeur vous accorde une licence personnelle, non exclusive et non transférable d'utiliser le Logiciel
+   sur les ordinateurs dont vous êtes propriétaire ou que vous administrez, pour protéger ces ordinateurs.
+   L'étendue de la licence (nombre de postes, durée, usage commercial) est celle indiquée lors de
+   l'acquisition ; à défaut d'indication, un poste et un usage personnel.
+
+3. Restrictions
+   Sauf accord écrit de l'Éditeur ou exception prévue par la loi, il est interdit :
+   a) de copier, distribuer, louer, prêter, revendre ou sous-licencier le Logiciel ;
+   b) de modifier le Logiciel ou d'en créer des œuvres dérivées ;
+   c) de décompiler, désassembler ou faire de l'ingénierie inverse, au-delà de ce que permet
+      l'article L.122-6-1 du Code de la propriété intellectuelle (interopérabilité) ;
+   d) de supprimer ou modifier les mentions de propriété, les empreintes ou les signatures ;
+   e) d'utiliser le Logiciel pour attaquer, surveiller ou perturber des systèmes que vous n'êtes pas
+      autorisé à administrer.
+
+4. Composants tiers
+   Le Logiciel inclut des composants libres (CPython, .NET, bibliothèques du tableau de bord) distribués
+   sous leurs propres licences, listées dans LICENCES-TIERS.md et sbom.json. Ces licences s'appliquent
+   à ces composants ; le présent contrat ne les restreint pas.
+
+5. Fonctionnement et données
+   Le Logiciel fonctionne localement. Il n'envoie aucune donnée à l'Éditeur ni à un tiers sans votre
+   autorisation. Il ne désactive pas votre antivirus et ne crée aucune exclusion antivirus. Les blocages
+   réels du pare-feu ne sont disponibles qu'en machine virtuelle de laboratoire.
+
+6. Absence de garantie
+   Le Logiciel est fourni « en l'état ». Aucun outil de sécurité ne garantit la détection de toutes les
+   menaces. Dans les limites permises par la loi, l'Éditeur exclut toute garantie d'adéquation à un usage
+   particulier et d'absence d'erreur. Les droits que vous tenez de la loi en tant que consommateur ne sont
+   pas affectés.
+
+7. Limitation de responsabilité
+   Dans les limites permises par la loi, l'Éditeur n'est pas responsable des dommages indirects (perte de
+   données, d'exploitation ou de chiffre d'affaires) liés à l'utilisation du Logiciel. Sa responsabilité
+   totale est limitée au montant payé pour la licence. Cette limitation ne s'applique pas en cas de faute
+   lourde ou intentionnelle, ni aux dommages corporels.
+
+8. Résiliation
+   La licence prend fin automatiquement si vous ne respectez pas le présent contrat. Vous devez alors
+   cesser d'utiliser le Logiciel et le désinstaller.
+
+9. Droit applicable
+   Le présent contrat est régi par le droit français. À défaut d'accord amiable, les tribunaux français
+   sont compétents, sous réserve des règles impératives protégeant les consommateurs.
